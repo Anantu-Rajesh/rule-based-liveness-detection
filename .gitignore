@@ -1,0 +1,169 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.virtualenv/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+.settings/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+notebooks/.ipynb_checkpoints
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Testing
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+*.cover
+*.hypothesis/
+
+# Models & Weights (large files)
+models/*.pth
+models/*.pt
+models/*.ckpt
+models/*.pb
+models/*.h5
+models/*.pkl
+models/*.onnx
+# Keep the task file but ignore other large models
+!models/face_landmarker.task
+
+# Datasets (large files)
+data/raw/
+data/processed/
+data/datasets/
+data/external/
+datasets/
+*.mp4
+*.avi
+*.mov
+# Keep sample images for testing
+!data/samples/
+
+# Checkpoints & Training artifacts
+checkpoints/
+runs/
+logs/
+*.log
+events.out.tfevents.*
+lightning_logs/
+
+# TensorBoard
+tensorboard/
+tb_logs/
+
+# Cache
+.cache/
+*.cache
+.pytest_cache/
+
+# Documentation (sensitive/interview prep)
+TECHNICAL_DOCUMENTATION.md
+NOTES.md
+INTERVIEW_PREP.md
+TODO.md
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# OS specific
+.DS_Store
+Thumbs.db
+*.lnk
+desktop.ini
+
+# MyPy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# Pytype
+.pytype/
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Compiled files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.manifest
+*.spec
+
+# Video recordings (testing)
+recordings/
+captures/
+*.webm
+
+# Personal notes
+PERSONAL_NOTES.txt
+notes.txt
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Keep directory structure
+!data/models/.gitkeep
+!data/datasets/.gitkeep
+!data/checkpoints/.gitkeep
+!logs/.gitkeep
